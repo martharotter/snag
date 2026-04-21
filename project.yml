@@ -1,0 +1,110 @@
+name: Snag
+options:
+  bundleIdPrefix: com.martharotter.snag
+  deploymentTarget:
+    watchOS: "11.0"
+    iOS: "17.0"
+
+schemes:
+  Snag Watch App:
+    build:
+      targets:
+        Snag Watch App: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+
+  Snag iOS:
+    build:
+      targets:
+        Snag iOS: all
+        SnagTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - name: SnagTests
+          parallelizable: true
+    archive:
+      config: Release
+
+targets:
+  Snag Watch App:
+    type: application
+    platform: watchOS
+    sources:
+      - Snag Watch App
+      - Shared
+      - SnagApp.swift
+    dependencies:
+      - sdk: WatchConnectivity.framework
+    entitlements:
+      path: Snag Watch App/Snag.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers:
+          - iCloud.com.martharotter.snag
+        com.apple.developer.icloud-services:
+          - CloudKit
+    settings:
+      base:
+        PRODUCT_NAME: Snag
+        PRODUCT_BUNDLE_IDENTIFIER: com.martharotter.snag.watch
+        SWIFT_VERSION: "5.9"
+        OTHER_LDFLAGS: $(inherited) -weak_framework UIUtilities
+        FRAMEWORK_SEARCH_PATHS: $(inherited) $(SRCROOT)/SDKStubs $(SDKROOT)/System/Library/SubFrameworks
+        OTHER_CFLAGS: $(inherited) -F$(SDKROOT)/System/Library/SubFrameworks
+        OTHER_SWIFT_FLAGS: $(inherited) -Xcc -F$(SDKROOT)/System/Library/SubFrameworks
+    info:
+      path: Snag Watch App/Info.plist
+      properties:
+        WKApplication: true
+        WKRunsIndependentlyOfCompanionApp: true
+        WKCompanionAppBundleIdentifier: com.martharotter.snag
+        UISupportedInterfaceOrientations: []
+        WKBackgroundModes:
+          - remote-notification
+        NSMicrophoneUsageDescription: "Snag records your voice to capture notes."
+        NSSpeechRecognitionUsageDescription: "Snag uses speech recognition to transcribe your voice notes."
+
+  Snag iOS:
+    type: application
+    platform: iOS
+    sources:
+      - Snag iOS App
+      - Shared
+    dependencies:
+      - sdk: EventKit.framework
+      - sdk: Speech.framework
+      - sdk: WatchConnectivity.framework
+    settings:
+      base:
+        PRODUCT_NAME: Snag
+        PRODUCT_BUNDLE_IDENTIFIER: com.martharotter.snag
+        SWIFT_VERSION: "5.9"
+    info:
+      path: Snag iOS App/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - remote-notification
+        NSRemindersUsageDescription: "Snag needs access to Reminders to move your notes there."
+        NSCalendarsUsageDescription: "Snag needs access to Calendar to move your notes there."
+        NSMicrophoneUsageDescription: "Snag records your voice to capture notes."
+        NSSpeechRecognitionUsageDescription: "Snag uses speech recognition to transcribe your voice notes."
+
+  SnagTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - SnagTests
+    dependencies:
+      - target: Snag iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.martharotter.snag.tests
+        SWIFT_VERSION: "5.9"
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Snag.app/Snag
+        BUNDLE_LOADER: $(TEST_HOST)

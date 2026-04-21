@@ -1,0 +1,6 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-watchos-simulator, arm64-watchos ]
+install-name:    '/System/Library/SubFrameworks/UIUtilities.framework/UIUtilities'
+current-version: 1
+...
