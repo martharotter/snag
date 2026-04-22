@@ -8,51 +8,61 @@
 
 /* Begin PBXBuildFile section */
 		0047BAB0498914C14D44CC3B /* PersonNoteSectionRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46CBF4DC54DFD5A41E03A4FC /* PersonNoteSectionRouter.swift */; };
-		024E7F293303579C9E360648 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51508F5E9CE19AE1149137C8 /* WatchConnectivityManager.swift */; };
 		02E762328DC62B5036E68FE0 /* ListenItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E406D1099E5981F21D095048 /* ListenItem.swift */; };
 		0B7E2FA7D3B772A1859699FD /* PersonNoteSectionRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46CBF4DC54DFD5A41E03A4FC /* PersonNoteSectionRouter.swift */; };
 		138456A56E7A9A51AC6421CB /* SnagContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682E9BF15EBB2A4DD76D622A /* SnagContainer.swift */; };
+		19DE518DA13CEDE474BEB436 /* iOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C84863BF009EA6F064875FF /* iOSContentView.swift */; };
+		19E6E14511939BE0D9D91DAC /* HealthLogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEEDAB3D02906F917BE9368F /* HealthLogSheet.swift */; };
 		1CD0470897E7F202B528FF10 /* ListenItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E406D1099E5981F21D095048 /* ListenItem.swift */; };
+		1DA846E27B1B6CC711AC3E33 /* ListenDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF94799A447E627819D5EB7 /* ListenDetailView.swift */; };
+		201FEC4F1208E1621CB7488C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CE79C19E63D87AE2E99BFDE /* ContentView.swift */; };
 		22182D308CCE1469AB938C56 /* PersonMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAD7546FFD8978DAB2B795DA /* PersonMatcher.swift */; };
-		22789AB3A1D818D437CB16B5 /* ReflectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFA77825D1F242B2AF9B4BC1 /* ReflectService.swift */; };
 		2771CAB841B357C9E964EF8D /* EventKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12BB961E4A9DD3386A5AB3A4 /* EventKit.framework */; };
 		28150BCCB196A98896FE8C10 /* ListenItemTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8416B79A8BB91B8DE9024C73 /* ListenItemTests.swift */; };
-		489A11EBEB84592C75899729 /* ListenRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4D974A9800A10C70FF00155 /* ListenRecordingView.swift */; };
+		2EEBC75935407235F2AC909F /* ListenRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 413DF821FF97F9701A57311F /* ListenRecordingView.swift */; };
+		326F3D351F0CABCF253834BE /* ListenTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F93DB3B7EF8DE051051487F /* ListenTranscriber.swift */; };
+		37D3A0929F8EC6BC350F13AE /* iOSSpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8490D055FA8EF724B715B5B /* iOSSpeechRecognizer.swift */; };
+		38670DC698571FF02048F2FC /* SnagActionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D056D3D9902457535E403DB6 /* SnagActionSheet.swift */; };
 		4A01F0B53A3D57087C2485A5 /* SnagItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23AFCC564EFA48B0FA5EF49 /* SnagItem.swift */; };
-		4EEC8AF8B148BFD338C43457 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68046AEA85F4ABD91C5FE304 /* ContentView.swift */; };
 		504FF65CB4B931C9C87CD6DB /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A73F182E2F23A77F053D975F /* WatchConnectivity.framework */; };
-		507847BB2EAB69DBD8B58C8F /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B64EE48832CA17D9B1DDD102 /* PersonDetailView.swift */; };
+		562F3E640EC5330F8F55096B /* SnagItemIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4C085FBA0C5BC365630A61C /* SnagItemIntent.swift */; };
 		575E808A3C6D5F6431AD289E /* SnagItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23AFCC564EFA48B0FA5EF49 /* SnagItem.swift */; };
 		5950FE53077F7C02CB3F0F5E /* PersonNoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DD339F19B730CAD43EC27C /* PersonNoteService.swift */; };
-		596829B6BA1515A5ABB80C79 /* ListenRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A749E61BF3A07462533931 /* ListenRecorder.swift */; };
+		5A5ED69A349712068AAB8CF4 /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901956D10258B325048B9731 /* PersonDetailView.swift */; };
 		5F45F1A7A1F9D22C6B1C3FDC /* SnagContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682E9BF15EBB2A4DD76D622A /* SnagContainer.swift */; };
-		5F51A37F92223F07B10CCE66 /* iOSRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C02A70F6A40DAA84A48F57 /* iOSRecordingView.swift */; };
-		6615617A32407B2EE7F80503 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DD1F053279A20DB5894794C7 /* Assets.xcassets */; };
+		637DD542857744BE966E3044 /* HealthLogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C3BAF3A31D43CF40D37AEB /* HealthLogService.swift */; };
+		64F10CF7A265E85A847C43C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E57AC18616F375A58DB88F04 /* Assets.xcassets */; };
 		6B05DBF14BC0F633DC41CF98 /* SnagApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C19E075C28E484C7D604EC8 /* SnagApp.swift */; };
+		6D7055A64151317F24BA7167 /* ListenListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36294ACD5DB64E95E7044947 /* ListenListView.swift */; };
+		72ABB16BF96175E093797035 /* PersonPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D1B8E6979446CC77C6379D5 /* PersonPickerView.swift */; };
+		73F2C8F9588ED449D955A283 /* EventKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD686B403895334197F3BEC4 /* EventKitManager.swift */; };
+		74BD49AD0861EEAB40FA8F3C /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54D47DABAF8E9A14D9CAC367 /* Secrets.swift */; };
 		74C530280438A3356570A101 /* WatchConnectivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A73F182E2F23A77F053D975F /* WatchConnectivity.framework */; };
-		75EC7174329056688FBEF3F2 /* PersonPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69788B6C8C3142EDF4BDE695 /* PersonPickerView.swift */; };
-		7939AE61F2EA620B1E31290C /* SnagApp_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD5B826443AEFD5BFDEB4B5F /* SnagApp_iOS.swift */; };
-		7D505913119E7E497296BBC5 /* AppleNotesPersonNoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A7A3862CBF7147B8B55F0F /* AppleNotesPersonNoteService.swift */; };
-		966D096FB07BF9B25120BF68 /* ListenListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAB53A335DCFEA75B06F9EA3 /* ListenListView.swift */; };
+		79AE7204B5A8F5E32EC114DD /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54D47DABAF8E9A14D9CAC367 /* Secrets.swift */; };
+		84BB8985601B9D0A711ED06F /* SnagShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448B9799EE2F86A9CBEC4782 /* SnagShortcuts.swift */; };
+		92C11D896A454F7B7842D1B1 /* ListenRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AA63E13BCA6C7F6C1321079 /* ListenRecorder.swift */; };
 		98E4802C934E8303C6FDA38B /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EF88F4EE61D50892638844C7 /* Speech.framework */; };
-		99AB590453E807533A7E4BA4 /* ListenDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73E1B38D8A0D13807B6537C5 /* ListenDetailView.swift */; };
-		9A1E822AE27777347D4116A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 16C4B327EA559831BF63D568 /* Assets.xcassets */; };
-		A1BCB1139E3C691FBEA1161F /* PeopleListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 735DDCE3D66DABC001BE7145 /* PeopleListView.swift */; };
+		98F38E0C8DBCC3AA2F0D1470 /* AppleNotesPersonNoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C50A2E5CA2ECE8650E76CA9 /* AppleNotesPersonNoteService.swift */; };
+		A3E32D91F42F1FFBD85FC4CB /* SnagApp_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812E24097BFCED77D6BEF6AE /* SnagApp_iOS.swift */; };
 		A4B0790E01CCD1441E9F992D /* PersonReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D0BEBC965307B5681969EF /* PersonReference.swift */; };
-		ADB2BC38D5D9F1CFF9B66614 /* iOSSpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728A574812C185781658C160 /* iOSSpeechRecognizer.swift */; };
-		B0724FA2D2283EDFD918B992 /* ListenTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09377BFB494001EEE816654B /* ListenTranscriber.swift */; };
-		B51D6EB3B4BCB4C65B2048CD /* SnagActionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57DE9C6A2D9E4ED5414E3CE2 /* SnagActionSheet.swift */; };
-		BCB359116368C6E56442950A /* iOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33D92A94379A1BC3E2F3FBE /* iOSContentView.swift */; };
+		AB71F19D405936607F2FA41E /* EmailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65F9D31E801CD29D0779062 /* EmailService.swift */; };
+		B10656FF2F9858C50055E4DB /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10656FE2F9858C50055E4DB /* WidgetKit.framework */; };
+		B10657012F9858C50055E4DB /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10657002F9858C50055E4DB /* SwiftUI.framework */; };
+		B106570C2F9858C70055E4DB /* SnagWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B10656FD2F9858C50055E4DB /* SnagWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B10657192F9859A30055E4DB /* SnagItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23AFCC564EFA48B0FA5EF49 /* SnagItem.swift */; };
+		B718015A50821A90165F7255 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7B820325377E670CA3FA629 /* RecordingView.swift */; };
+		BB2F7E3FAB4293AA1ADC4D06 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE198B27AD9C6D3D34090993 /* WatchConnectivityManager.swift */; };
+		C16E108AE142FDE3971725E8 /* PeopleListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CE805700C31C9031A779148 /* PeopleListView.swift */; };
+		C5D98506A02CABDB4C0C8D03 /* ListenAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 288AB2B5D84EB5DA7B24A9CE /* ListenAudioPlayer.swift */; };
 		C696AE0F0846AC3843B15014 /* PersonReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D0BEBC965307B5681969EF /* PersonReference.swift */; };
-		CC85A66ABE59674F456D8C02 /* EventKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B943CFFE4208648B9E33236B /* EventKitManager.swift */; };
-		CE988F8B607214943C62773D /* HealthLogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A6AF928DFD225F6DAE62127 /* HealthLogSheet.swift */; };
-		D39EDA338A1A2755E07092C5 /* HealthLogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A9BD1EFFE589F6E50F14C6E /* HealthLogService.swift */; };
-		D9793DD0987CDB5AB6001B25 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C71290AB5CD40DB876344B1 /* RecordingView.swift */; };
+		CBAA4D7547D21AF869E2D802 /* iOSConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71F57A4AD84CE4FBD271ED11 /* iOSConnectivityManager.swift */; };
 		DAAA29357C07120FCC49902F /* PersonNoteService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47DD339F19B730CAD43EC27C /* PersonNoteService.swift */; };
-		DB208CEBDD517F3A720566ED /* ListenAudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E042CED1651E826531BA700A /* ListenAudioPlayer.swift */; };
+		DD210DBA6C505E9B48E89B38 /* iOSRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36022745B00D1A944764B758 /* iOSRecordingView.swift */; };
+		DEE6520D356BD023B031E27D /* ReflectService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 616D01FEE43D894F653C35A1 /* ReflectService.swift */; };
+		EAA363D74EF47EF0C4C71759 /* Secrets.swift.template in Resources */ = {isa = PBXBuildFile; fileRef = 546180C005F000F15CB593D4 /* Secrets.swift.template */; };
 		F2402D919A70BB2CADF30E88 /* PersonMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAD7546FFD8978DAB2B795DA /* PersonMatcher.swift */; };
-		F767759E2F5D985DEE13E6A5 /* EmailService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524F14EED593BD32D30C477D /* EmailService.swift */; };
-		FBEC9125A70D38894E472243 /* iOSConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C4B45C5E56D96753E55E58 /* iOSConnectivityManager.swift */; };
+		FB364CD4CC15CE546E17D877 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8CA2EB7DC7A6118E8780C69 /* Assets.xcassets */; };
+		FB9AA90E1195308B6D598DA1 /* Secrets.swift.template in Resources */ = {isa = PBXBuildFile; fileRef = 546180C005F000F15CB593D4 /* Secrets.swift.template */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -63,55 +73,106 @@
 			remoteGlobalIDString = 85C8100328B4B3ABDF38440F;
 			remoteInfo = "Snag iOS";
 		};
+		B106570A2F9858C70055E4DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1173E3E3050BBE2ED78A7FD8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B10656FC2F9858C50055E4DB;
+			remoteInfo = SnagWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		B106570D2F9858C70055E4DB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B106570C2F9858C70055E4DB /* SnagWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		09377BFB494001EEE816654B /* ListenTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenTranscriber.swift; sourceTree = "<group>"; };
-		0C71290AB5CD40DB876344B1 /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		0957BDD2405927196BE66B66 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0D3BF62A58F7901369E8B5E1 /* Snag.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Snag.entitlements; sourceTree = "<group>"; };
 		0ECDFD44C9E55CD4D279874F /* Snag Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "Snag Watch App.app"; path = Snag.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F93DB3B7EF8DE051051487F /* ListenTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenTranscriber.swift; sourceTree = "<group>"; };
 		12BB961E4A9DD3386A5AB3A4 /* EventKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = EventKit.framework; path = System/Library/Frameworks/EventKit.framework; sourceTree = SDKROOT; };
 		14AC146FF22EC9A709546784 /* SnagTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SnagTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		16C4B327EA559831BF63D568 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		3A6AF928DFD225F6DAE62127 /* HealthLogSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthLogSheet.swift; sourceTree = "<group>"; };
-		3E8F88965F248F837A75E4C4 /* Snag.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Snag.entitlements; sourceTree = "<group>"; };
+		1CE79C19E63D87AE2E99BFDE /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		288AB2B5D84EB5DA7B24A9CE /* ListenAudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenAudioPlayer.swift; sourceTree = "<group>"; };
+		33C3BAF3A31D43CF40D37AEB /* HealthLogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthLogService.swift; sourceTree = "<group>"; };
+		36022745B00D1A944764B758 /* iOSRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSRecordingView.swift; sourceTree = "<group>"; };
+		36294ACD5DB64E95E7044947 /* ListenListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenListView.swift; sourceTree = "<group>"; };
+		3AA63E13BCA6C7F6C1321079 /* ListenRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenRecorder.swift; sourceTree = "<group>"; };
+		413DF821FF97F9701A57311F /* ListenRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenRecordingView.swift; sourceTree = "<group>"; };
+		448B9799EE2F86A9CBEC4782 /* SnagShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagShortcuts.swift; sourceTree = "<group>"; };
 		46CBF4DC54DFD5A41E03A4FC /* PersonNoteSectionRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonNoteSectionRouter.swift; sourceTree = "<group>"; };
 		47DD339F19B730CAD43EC27C /* PersonNoteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonNoteService.swift; sourceTree = "<group>"; };
-		50C02A70F6A40DAA84A48F57 /* iOSRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSRecordingView.swift; sourceTree = "<group>"; };
-		51508F5E9CE19AE1149137C8 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
-		524F14EED593BD32D30C477D /* EmailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailService.swift; sourceTree = "<group>"; };
-		54A749E61BF3A07462533931 /* ListenRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenRecorder.swift; sourceTree = "<group>"; };
-		57DE9C6A2D9E4ED5414E3CE2 /* SnagActionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagActionSheet.swift; sourceTree = "<group>"; };
-		5A9BD1EFFE589F6E50F14C6E /* HealthLogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthLogService.swift; sourceTree = "<group>"; };
-		657EF54705A4D95B48798EA7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		68046AEA85F4ABD91C5FE304 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4D1B8E6979446CC77C6379D5 /* PersonPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonPickerView.swift; sourceTree = "<group>"; };
+		546180C005F000F15CB593D4 /* Secrets.swift.template */ = {isa = PBXFileReference; lastKnownFileType = text; path = Secrets.swift.template; sourceTree = "<group>"; };
+		54D47DABAF8E9A14D9CAC367 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		5C84863BF009EA6F064875FF /* iOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSContentView.swift; sourceTree = "<group>"; };
+		60666E44B3CDD0B061A70474 /* Snag.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Snag.entitlements; sourceTree = "<group>"; };
+		616D01FEE43D894F653C35A1 /* ReflectService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectService.swift; sourceTree = "<group>"; };
 		682E9BF15EBB2A4DD76D622A /* SnagContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagContainer.swift; sourceTree = "<group>"; };
-		69788B6C8C3142EDF4BDE695 /* PersonPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonPickerView.swift; sourceTree = "<group>"; };
+		6CE805700C31C9031A779148 /* PeopleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeopleListView.swift; sourceTree = "<group>"; };
 		70D0BEBC965307B5681969EF /* PersonReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonReference.swift; sourceTree = "<group>"; };
-		728A574812C185781658C160 /* iOSSpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSSpeechRecognizer.swift; sourceTree = "<group>"; };
-		735DDCE3D66DABC001BE7145 /* PeopleListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeopleListView.swift; sourceTree = "<group>"; };
-		73E1B38D8A0D13807B6537C5 /* ListenDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenDetailView.swift; sourceTree = "<group>"; };
+		71F57A4AD84CE4FBD271ED11 /* iOSConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSConnectivityManager.swift; sourceTree = "<group>"; };
+		7C50A2E5CA2ECE8650E76CA9 /* AppleNotesPersonNoteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleNotesPersonNoteService.swift; sourceTree = "<group>"; };
+		812E24097BFCED77D6BEF6AE /* SnagApp_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagApp_iOS.swift; sourceTree = "<group>"; };
 		8416B79A8BB91B8DE9024C73 /* ListenItemTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenItemTests.swift; sourceTree = "<group>"; };
 		8C19E075C28E484C7D604EC8 /* SnagApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagApp.swift; sourceTree = "<group>"; };
-		92896389043EA5CF27652918 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		A248FE788DFBEA75713F8E44 /* Snag.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Snag.entitlements; sourceTree = "<group>"; };
+		901956D10258B325048B9731 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
+		A4C085FBA0C5BC365630A61C /* SnagItemIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagItemIntent.swift; sourceTree = "<group>"; };
+		A65F9D31E801CD29D0779062 /* EmailService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailService.swift; sourceTree = "<group>"; };
 		A73F182E2F23A77F053D975F /* WatchConnectivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WatchConnectivity.framework; path = System/Library/Frameworks/WatchConnectivity.framework; sourceTree = SDKROOT; };
-		B64EE48832CA17D9B1DDD102 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
-		B7A7A3862CBF7147B8B55F0F /* AppleNotesPersonNoteService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleNotesPersonNoteService.swift; sourceTree = "<group>"; };
-		B943CFFE4208648B9E33236B /* EventKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitManager.swift; sourceTree = "<group>"; };
-		BAB53A335DCFEA75B06F9EA3 /* ListenListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenListView.swift; sourceTree = "<group>"; };
+		AE198B27AD9C6D3D34090993 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		AEEDAB3D02906F917BE9368F /* HealthLogSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthLogSheet.swift; sourceTree = "<group>"; };
+		B10656FD2F9858C50055E4DB /* SnagWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SnagWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10656FE2F9858C50055E4DB /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B10657002F9858C50055E4DB /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B106571A2F9859C20055E4DB /* SnagWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SnagWidgetExtension.entitlements; sourceTree = "<group>"; };
+		B106571B2F985B110055E4DB /* Snag iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Snag iOS.entitlements"; sourceTree = "<group>"; };
+		B8490D055FA8EF724B715B5B /* iOSSpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSSpeechRecognizer.swift; sourceTree = "<group>"; };
 		C2C0B8C58659C691865ED11F /* Snag.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Snag.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		C7C4B45C5E56D96753E55E58 /* iOSConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSConnectivityManager.swift; sourceTree = "<group>"; };
+		D056D3D9902457535E403DB6 /* SnagActionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagActionSheet.swift; sourceTree = "<group>"; };
+		D8CA2EB7DC7A6118E8780C69 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		DAD7546FFD8978DAB2B795DA /* PersonMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonMatcher.swift; sourceTree = "<group>"; };
-		DD1F053279A20DB5894794C7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		DFA77825D1F242B2AF9B4BC1 /* ReflectService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflectService.swift; sourceTree = "<group>"; };
-		E042CED1651E826531BA700A /* ListenAudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenAudioPlayer.swift; sourceTree = "<group>"; };
+		DD686B403895334197F3BEC4 /* EventKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitManager.swift; sourceTree = "<group>"; };
 		E23AFCC564EFA48B0FA5EF49 /* SnagItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagItem.swift; sourceTree = "<group>"; };
 		E406D1099E5981F21D095048 /* ListenItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenItem.swift; sourceTree = "<group>"; };
-		E4D974A9800A10C70FF00155 /* ListenRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenRecordingView.swift; sourceTree = "<group>"; };
+		E57AC18616F375A58DB88F04 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E7B820325377E670CA3FA629 /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
 		EF88F4EE61D50892638844C7 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
-		F33D92A94379A1BC3E2F3FBE /* iOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSContentView.swift; sourceTree = "<group>"; };
-		FD5B826443AEFD5BFDEB4B5F /* SnagApp_iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnagApp_iOS.swift; sourceTree = "<group>"; };
+		F7039F8C6040E7D506213D20 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FEF94799A447E627819D5EB7 /* ListenDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B10657102F9858C70055E4DB /* Exceptions for "SnagWidget" folder in "SnagWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B10656FC2F9858C50055E4DB /* SnagWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B10657022F9858C50055E4DB /* SnagWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B10657102F9858C70055E4DB /* Exceptions for "SnagWidget" folder in "SnagWidgetExtension" target */,
+			);
+			path = SnagWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		42E8FA3BE2106C3E206FDFB1 /* Frameworks */ = {
@@ -119,6 +180,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				504FF65CB4B931C9C87CD6DB /* WatchConnectivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10656FA2F9858C50055E4DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10657012F9858C50055E4DB /* SwiftUI.framework in Frameworks */,
+				B10656FF2F9858C50055E4DB /* WidgetKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -143,6 +213,8 @@
 				46CBF4DC54DFD5A41E03A4FC /* PersonNoteSectionRouter.swift */,
 				47DD339F19B730CAD43EC27C /* PersonNoteService.swift */,
 				70D0BEBC965307B5681969EF /* PersonReference.swift */,
+				54D47DABAF8E9A14D9CAC367 /* Secrets.swift */,
+				546180C005F000F15CB593D4 /* Secrets.swift.template */,
 				682E9BF15EBB2A4DD76D622A /* SnagContainer.swift */,
 				E23AFCC564EFA48B0FA5EF49 /* SnagItem.swift */,
 			);
@@ -157,31 +229,74 @@
 			path = SnagTests;
 			sourceTree = "<group>";
 		};
-		36ED2FF7B63D352EBF86F75C /* SnagWatchApp */ = {
+		647130F0E3246A28B416837B /* Intents */ = {
 			isa = PBXGroup;
 			children = (
-				DD1F053279A20DB5894794C7 /* Assets.xcassets */,
-				68046AEA85F4ABD91C5FE304 /* ContentView.swift */,
-				524F14EED593BD32D30C477D /* EmailService.swift */,
-				92896389043EA5CF27652918 /* Info.plist */,
-				0C71290AB5CD40DB876344B1 /* RecordingView.swift */,
-				A248FE788DFBEA75713F8E44 /* Snag.entitlements */,
-				51508F5E9CE19AE1149137C8 /* WatchConnectivityManager.swift */,
+				A4C085FBA0C5BC365630A61C /* SnagItemIntent.swift */,
+				448B9799EE2F86A9CBEC4782 /* SnagShortcuts.swift */,
 			);
-			path = SnagWatchApp;
+			path = Intents;
 			sourceTree = "<group>";
 		};
 		776AB0DC7C6D0659E9A16B3C = {
 			isa = PBXGroup;
 			children = (
+				B106571B2F985B110055E4DB /* Snag iOS.entitlements */,
+				B106571A2F9859C20055E4DB /* SnagWidgetExtension.entitlements */,
 				8C19E075C28E484C7D604EC8 /* SnagApp.swift */,
 				06027982822222F565366A4D /* Shared */,
-				EEC836A54986FFA1148EC89C /* SnagiOSApp */,
-				36ED2FF7B63D352EBF86F75C /* SnagWatchApp */,
+				81C4D082D3C4793797FD36EF /* SnagiOSApp */,
 				2931876C425EA38536CF513A /* SnagTests */,
+				7C3D33D9FA6D2DC3E723846F /* SnagWatchApp */,
+				B10657022F9858C50055E4DB /* SnagWidget */,
 				98996BFBDABBDE9F57BE5C58 /* Frameworks */,
 				FC7D766527323A2A2F51C27F /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		7C3D33D9FA6D2DC3E723846F /* SnagWatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				E57AC18616F375A58DB88F04 /* Assets.xcassets */,
+				1CE79C19E63D87AE2E99BFDE /* ContentView.swift */,
+				A65F9D31E801CD29D0779062 /* EmailService.swift */,
+				F7039F8C6040E7D506213D20 /* Info.plist */,
+				E7B820325377E670CA3FA629 /* RecordingView.swift */,
+				0D3BF62A58F7901369E8B5E1 /* Snag.entitlements */,
+				AE198B27AD9C6D3D34090993 /* WatchConnectivityManager.swift */,
+			);
+			path = SnagWatchApp;
+			sourceTree = "<group>";
+		};
+		81C4D082D3C4793797FD36EF /* SnagiOSApp */ = {
+			isa = PBXGroup;
+			children = (
+				7C50A2E5CA2ECE8650E76CA9 /* AppleNotesPersonNoteService.swift */,
+				D8CA2EB7DC7A6118E8780C69 /* Assets.xcassets */,
+				DD686B403895334197F3BEC4 /* EventKitManager.swift */,
+				33C3BAF3A31D43CF40D37AEB /* HealthLogService.swift */,
+				AEEDAB3D02906F917BE9368F /* HealthLogSheet.swift */,
+				0957BDD2405927196BE66B66 /* Info.plist */,
+				71F57A4AD84CE4FBD271ED11 /* iOSConnectivityManager.swift */,
+				5C84863BF009EA6F064875FF /* iOSContentView.swift */,
+				36022745B00D1A944764B758 /* iOSRecordingView.swift */,
+				B8490D055FA8EF724B715B5B /* iOSSpeechRecognizer.swift */,
+				288AB2B5D84EB5DA7B24A9CE /* ListenAudioPlayer.swift */,
+				FEF94799A447E627819D5EB7 /* ListenDetailView.swift */,
+				36294ACD5DB64E95E7044947 /* ListenListView.swift */,
+				3AA63E13BCA6C7F6C1321079 /* ListenRecorder.swift */,
+				413DF821FF97F9701A57311F /* ListenRecordingView.swift */,
+				0F93DB3B7EF8DE051051487F /* ListenTranscriber.swift */,
+				6CE805700C31C9031A779148 /* PeopleListView.swift */,
+				901956D10258B325048B9731 /* PersonDetailView.swift */,
+				4D1B8E6979446CC77C6379D5 /* PersonPickerView.swift */,
+				616D01FEE43D894F653C35A1 /* ReflectService.swift */,
+				60666E44B3CDD0B061A70474 /* Snag.entitlements */,
+				D056D3D9902457535E403DB6 /* SnagActionSheet.swift */,
+				812E24097BFCED77D6BEF6AE /* SnagApp_iOS.swift */,
+				647130F0E3246A28B416837B /* Intents */,
+			);
+			path = SnagiOSApp;
 			sourceTree = "<group>";
 		};
 		98996BFBDABBDE9F57BE5C58 /* Frameworks */ = {
@@ -190,38 +305,10 @@
 				12BB961E4A9DD3386A5AB3A4 /* EventKit.framework */,
 				EF88F4EE61D50892638844C7 /* Speech.framework */,
 				A73F182E2F23A77F053D975F /* WatchConnectivity.framework */,
+				B10656FE2F9858C50055E4DB /* WidgetKit.framework */,
+				B10657002F9858C50055E4DB /* SwiftUI.framework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		EEC836A54986FFA1148EC89C /* SnagiOSApp */ = {
-			isa = PBXGroup;
-			children = (
-				B7A7A3862CBF7147B8B55F0F /* AppleNotesPersonNoteService.swift */,
-				16C4B327EA559831BF63D568 /* Assets.xcassets */,
-				B943CFFE4208648B9E33236B /* EventKitManager.swift */,
-				5A9BD1EFFE589F6E50F14C6E /* HealthLogService.swift */,
-				3A6AF928DFD225F6DAE62127 /* HealthLogSheet.swift */,
-				657EF54705A4D95B48798EA7 /* Info.plist */,
-				C7C4B45C5E56D96753E55E58 /* iOSConnectivityManager.swift */,
-				F33D92A94379A1BC3E2F3FBE /* iOSContentView.swift */,
-				50C02A70F6A40DAA84A48F57 /* iOSRecordingView.swift */,
-				728A574812C185781658C160 /* iOSSpeechRecognizer.swift */,
-				E042CED1651E826531BA700A /* ListenAudioPlayer.swift */,
-				73E1B38D8A0D13807B6537C5 /* ListenDetailView.swift */,
-				BAB53A335DCFEA75B06F9EA3 /* ListenListView.swift */,
-				54A749E61BF3A07462533931 /* ListenRecorder.swift */,
-				E4D974A9800A10C70FF00155 /* ListenRecordingView.swift */,
-				09377BFB494001EEE816654B /* ListenTranscriber.swift */,
-				735DDCE3D66DABC001BE7145 /* PeopleListView.swift */,
-				B64EE48832CA17D9B1DDD102 /* PersonDetailView.swift */,
-				69788B6C8C3142EDF4BDE695 /* PersonPickerView.swift */,
-				DFA77825D1F242B2AF9B4BC1 /* ReflectService.swift */,
-				3E8F88965F248F837A75E4C4 /* Snag.entitlements */,
-				57DE9C6A2D9E4ED5414E3CE2 /* SnagActionSheet.swift */,
-				FD5B826443AEFD5BFDEB4B5F /* SnagApp_iOS.swift */,
-			);
-			path = SnagiOSApp;
 			sourceTree = "<group>";
 		};
 		FC7D766527323A2A2F51C27F /* Products */ = {
@@ -230,6 +317,7 @@
 				C2C0B8C58659C691865ED11F /* Snag.app */,
 				0ECDFD44C9E55CD4D279874F /* Snag Watch App.app */,
 				14AC146FF22EC9A709546784 /* SnagTests.xctest */,
+				B10656FD2F9858C50055E4DB /* SnagWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -263,10 +351,12 @@
 				43F8EB196FDF59E7AB2443FB /* Sources */,
 				92A4DF6084FA2AC33C000E1B /* Resources */,
 				C636C98DBF982421F09D842A /* Frameworks */,
+				B106570D2F9858C70055E4DB /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				B106570B2F9858C70055E4DB /* PBXTargetDependency */,
 			);
 			name = "Snag iOS";
 			packageProductDependencies = (
@@ -274,6 +364,28 @@
 			productName = "Snag iOS";
 			productReference = C2C0B8C58659C691865ED11F /* Snag.app */;
 			productType = "com.apple.product-type.application";
+		};
+		B10656FC2F9858C50055E4DB /* SnagWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10657112F9858C70055E4DB /* Build configuration list for PBXNativeTarget "SnagWidgetExtension" */;
+			buildPhases = (
+				B10656F92F9858C50055E4DB /* Sources */,
+				B10656FA2F9858C50055E4DB /* Frameworks */,
+				B10656FB2F9858C50055E4DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B10657022F9858C50055E4DB /* SnagWidget */,
+			);
+			name = SnagWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = SnagWidgetExtension;
+			productReference = B10656FD2F9858C50055E4DB /* SnagWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 		FAA3B2C4D80AF87139725E57 /* SnagTests */ = {
 			isa = PBXNativeTarget;
@@ -300,7 +412,13 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B10656FC2F9858C50055E4DB = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
 			};
 			buildConfigurationList = 48324053BC4806901FC34B68 /* Build configuration list for PBXProject "Snag" */;
 			developmentRegion = en;
@@ -319,6 +437,7 @@
 				70A182EB2CF0523A45BA24D3 /* Snag Watch App */,
 				85C8100328B4B3ABDF38440F /* Snag iOS */,
 				FAA3B2C4D80AF87139725E57 /* SnagTests */,
+				B10656FC2F9858C50055E4DB /* SnagWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -328,7 +447,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6615617A32407B2EE7F80503 /* Assets.xcassets in Resources */,
+				64F10CF7A265E85A847C43C3 /* Assets.xcassets in Resources */,
+				EAA363D74EF47EF0C4C71759 /* Secrets.swift.template in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -336,7 +456,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9A1E822AE27777347D4116A3 /* Assets.xcassets in Resources */,
+				FB364CD4CC15CE546E17D877 /* Assets.xcassets in Resources */,
+				FB9AA90E1195308B6D598DA1 /* Secrets.swift.template in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10656FB2F9858C50055E4DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -355,33 +483,36 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7D505913119E7E497296BBC5 /* AppleNotesPersonNoteService.swift in Sources */,
-				CC85A66ABE59674F456D8C02 /* EventKitManager.swift in Sources */,
-				D39EDA338A1A2755E07092C5 /* HealthLogService.swift in Sources */,
-				CE988F8B607214943C62773D /* HealthLogSheet.swift in Sources */,
-				DB208CEBDD517F3A720566ED /* ListenAudioPlayer.swift in Sources */,
-				99AB590453E807533A7E4BA4 /* ListenDetailView.swift in Sources */,
+				98F38E0C8DBCC3AA2F0D1470 /* AppleNotesPersonNoteService.swift in Sources */,
+				73F2C8F9588ED449D955A283 /* EventKitManager.swift in Sources */,
+				637DD542857744BE966E3044 /* HealthLogService.swift in Sources */,
+				19E6E14511939BE0D9D91DAC /* HealthLogSheet.swift in Sources */,
+				C5D98506A02CABDB4C0C8D03 /* ListenAudioPlayer.swift in Sources */,
+				1DA846E27B1B6CC711AC3E33 /* ListenDetailView.swift in Sources */,
 				02E762328DC62B5036E68FE0 /* ListenItem.swift in Sources */,
-				966D096FB07BF9B25120BF68 /* ListenListView.swift in Sources */,
-				596829B6BA1515A5ABB80C79 /* ListenRecorder.swift in Sources */,
-				489A11EBEB84592C75899729 /* ListenRecordingView.swift in Sources */,
-				B0724FA2D2283EDFD918B992 /* ListenTranscriber.swift in Sources */,
-				A1BCB1139E3C691FBEA1161F /* PeopleListView.swift in Sources */,
-				507847BB2EAB69DBD8B58C8F /* PersonDetailView.swift in Sources */,
+				6D7055A64151317F24BA7167 /* ListenListView.swift in Sources */,
+				92C11D896A454F7B7842D1B1 /* ListenRecorder.swift in Sources */,
+				2EEBC75935407235F2AC909F /* ListenRecordingView.swift in Sources */,
+				326F3D351F0CABCF253834BE /* ListenTranscriber.swift in Sources */,
+				C16E108AE142FDE3971725E8 /* PeopleListView.swift in Sources */,
+				5A5ED69A349712068AAB8CF4 /* PersonDetailView.swift in Sources */,
 				F2402D919A70BB2CADF30E88 /* PersonMatcher.swift in Sources */,
 				0047BAB0498914C14D44CC3B /* PersonNoteSectionRouter.swift in Sources */,
 				DAAA29357C07120FCC49902F /* PersonNoteService.swift in Sources */,
-				75EC7174329056688FBEF3F2 /* PersonPickerView.swift in Sources */,
+				72ABB16BF96175E093797035 /* PersonPickerView.swift in Sources */,
 				A4B0790E01CCD1441E9F992D /* PersonReference.swift in Sources */,
-				22789AB3A1D818D437CB16B5 /* ReflectService.swift in Sources */,
-				B51D6EB3B4BCB4C65B2048CD /* SnagActionSheet.swift in Sources */,
-				7939AE61F2EA620B1E31290C /* SnagApp_iOS.swift in Sources */,
+				DEE6520D356BD023B031E27D /* ReflectService.swift in Sources */,
+				74BD49AD0861EEAB40FA8F3C /* Secrets.swift in Sources */,
+				38670DC698571FF02048F2FC /* SnagActionSheet.swift in Sources */,
+				A3E32D91F42F1FFBD85FC4CB /* SnagApp_iOS.swift in Sources */,
 				138456A56E7A9A51AC6421CB /* SnagContainer.swift in Sources */,
 				575E808A3C6D5F6431AD289E /* SnagItem.swift in Sources */,
-				FBEC9125A70D38894E472243 /* iOSConnectivityManager.swift in Sources */,
-				BCB359116368C6E56442950A /* iOSContentView.swift in Sources */,
-				5F51A37F92223F07B10CCE66 /* iOSRecordingView.swift in Sources */,
-				ADB2BC38D5D9F1CFF9B66614 /* iOSSpeechRecognizer.swift in Sources */,
+				562F3E640EC5330F8F55096B /* SnagItemIntent.swift in Sources */,
+				84BB8985601B9D0A711ED06F /* SnagShortcuts.swift in Sources */,
+				CBAA4D7547D21AF869E2D802 /* iOSConnectivityManager.swift in Sources */,
+				19DE518DA13CEDE474BEB436 /* iOSContentView.swift in Sources */,
+				DD210DBA6C505E9B48E89B38 /* iOSRecordingView.swift in Sources */,
+				37D3A0929F8EC6BC350F13AE /* iOSSpeechRecognizer.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -389,18 +520,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4EEC8AF8B148BFD338C43457 /* ContentView.swift in Sources */,
-				F767759E2F5D985DEE13E6A5 /* EmailService.swift in Sources */,
+				201FEC4F1208E1621CB7488C /* ContentView.swift in Sources */,
+				AB71F19D405936607F2FA41E /* EmailService.swift in Sources */,
 				1CD0470897E7F202B528FF10 /* ListenItem.swift in Sources */,
 				22182D308CCE1469AB938C56 /* PersonMatcher.swift in Sources */,
 				0B7E2FA7D3B772A1859699FD /* PersonNoteSectionRouter.swift in Sources */,
 				5950FE53077F7C02CB3F0F5E /* PersonNoteService.swift in Sources */,
 				C696AE0F0846AC3843B15014 /* PersonReference.swift in Sources */,
-				D9793DD0987CDB5AB6001B25 /* RecordingView.swift in Sources */,
+				B718015A50821A90165F7255 /* RecordingView.swift in Sources */,
+				79AE7204B5A8F5E32EC114DD /* Secrets.swift in Sources */,
 				6B05DBF14BC0F633DC41CF98 /* SnagApp.swift in Sources */,
 				5F45F1A7A1F9D22C6B1C3FDC /* SnagContainer.swift in Sources */,
 				4A01F0B53A3D57087C2485A5 /* SnagItem.swift in Sources */,
-				024E7F293303579C9E360648 /* WatchConnectivityManager.swift in Sources */,
+				BB2F7E3FAB4293AA1ADC4D06 /* WatchConnectivityManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10656F92F9858C50055E4DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10657192F9859A30055E4DB /* SnagItem.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -411,6 +551,11 @@
 			isa = PBXTargetDependency;
 			target = 85C8100328B4B3ABDF38440F /* Snag iOS */;
 			targetProxy = 78A293FB8BEA3B8EDAA85BC7 /* PBXContainerItemProxy */;
+		};
+		B106570B2F9858C70055E4DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B10656FC2F9858C50055E4DB /* SnagWidgetExtension */;
+			targetProxy = B106570A2F9858C70055E4DB /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -500,9 +645,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Snag iOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_TEAM = R3799MF9XN;
-				INFOPLIST_FILE = "Snag iOS App/Info.plist";
+				INFOPLIST_FILE = SnagiOSApp/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -519,9 +665,10 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Snag iOS.entitlements";
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				DEVELOPMENT_TEAM = R3799MF9XN;
-				INFOPLIST_FILE = "Snag iOS App/Info.plist";
+				INFOPLIST_FILE = SnagiOSApp/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -538,13 +685,13 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = "Snag Watch App/Snag.entitlements";
+				CODE_SIGN_ENTITLEMENTS = SnagWatchApp/Snag.entitlements;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/SDKStubs",
 					"$(SDKROOT)/System/Library/SubFrameworks",
 				);
-				INFOPLIST_FILE = "Snag Watch App/Info.plist";
+				INFOPLIST_FILE = SnagWatchApp/Info.plist;
 				OTHER_CFLAGS = (
 					"$(inherited)",
 					"-F$(SDKROOT)/System/Library/SubFrameworks",
@@ -638,17 +785,101 @@
 			};
 			name = Debug;
 		};
+		B106570E2F9858C70055E4DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = SnagWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3799MF9XN;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SnagWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SnagWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.martharotter.snag.SnagWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B106570F2F9858C70055E4DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CODE_SIGN_ENTITLEMENTS = SnagWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R3799MF9XN;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SnagWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SnagWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.martharotter.snag.SnagWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		E028CB7FB3CA3D81DB969D0B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = "Snag Watch App/Snag.entitlements";
+				CODE_SIGN_ENTITLEMENTS = SnagWatchApp/Snag.entitlements;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/SDKStubs",
 					"$(SDKROOT)/System/Library/SubFrameworks",
 				);
-				INFOPLIST_FILE = "Snag Watch App/Info.plist";
+				INFOPLIST_FILE = SnagWatchApp/Info.plist;
 				OTHER_CFLAGS = (
 					"$(inherited)",
 					"-F$(SDKROOT)/System/Library/SubFrameworks",
@@ -694,6 +925,15 @@
 			buildConfigurations = (
 				B08A190DB89EA9D8FCBDFBF3 /* Debug */,
 				08A3901248144B0F7F2EE355 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B10657112F9858C70055E4DB /* Build configuration list for PBXNativeTarget "SnagWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B106570E2F9858C70055E4DB /* Debug */,
+				B106570F2F9858C70055E4DB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
